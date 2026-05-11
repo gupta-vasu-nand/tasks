@@ -1,0 +1,97 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Main Gradient -->
+    <linearGradient id="mainGradient" x1="180" y1="180" x2="850" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4FD8"/>
+      <stop offset="50%" stop-color="#B84DFF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+
+    <!-- Glow -->
+    <radialGradient id="glowGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Shadow -->
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="30" flood-color="#A855F7" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Transparent Background -->
+
+  <!-- Outer Glow -->
+  <circle cx="512" cy="512" r="360" fill="url(#glowGradient)" opacity="0.8"/>
+
+  <!-- Rounded Card -->
+  <rect
+    x="190"
+    y="190"
+    width="644"
+    height="644"
+    rx="60"
+    fill="url(#mainGradient)"
+    opacity="0.18"
+    stroke="url(#mainGradient)"
+    stroke-opacity="0.35"
+    filter="url(#shadow)"
+  />
+
+  <!-- Icon Group -->
+  <g transform="translate(290 360)">
+    
+    <!-- Bars -->
+    <rect x="0" y="150" width="55" height="110" rx="10" fill="url(#mainGradient)"/>
+    <rect x="80" y="90" width="55" height="170" rx="10" fill="url(#mainGradient)"/>
+    <rect x="160" y="35" width="55" height="225" rx="10" fill="url(#mainGradient)"/>
+
+    <!-- Check -->
+    <path
+      d="M40 165L95 220L195 105"
+      stroke="white"
+      stroke-width="26"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- Arrow -->
+    <path
+      d="M-20 90C40 70 100 40 150 0C175 -20 205 -35 245 -50"
+      stroke="url(#mainGradient)"
+      stroke-width="16"
+      stroke-linecap="round"
+      fill="none"
+    />
+
+    <path
+      d="M228 -62L260 -58L244 -28"
+      fill="url(#mainGradient)"
+    />
+  </g>
+
+  <!-- Text -->
+  <g font-family="Inter, Poppins, Arial, sans-serif" font-weight="700">
+    <text
+      x="512"
+      y="650"
+      text-anchor="middle"
+      font-size="72"
+      fill="url(#mainGradient)"
+      letter-spacing="-2"
+    >
+      Progress
+    </text>
+
+    <text
+      x="512"
+      y="735"
+      text-anchor="middle"
+      font-size="72"
+      fill="url(#mainGradient)"
+      letter-spacing="-2"
+    >
+      Tracker
+    </text>
+  </g>
+</svg>
